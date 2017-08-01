@@ -1,5 +1,3 @@
-# Rhino
-
 Rhino, or Rhinoceros 3D, is a powerful 3D modeling application for all purpose, from industrial design, visual design to architecture. Recently Zaha Hadid Architects has demonstrated a project that use Rhino and Grasshopper as its primary CAAD.
 
 ## Installation
