@@ -1,4 +1,4 @@
-# Rhino and Grasshopper (1): Basics
+The very basics of Rhino and Grasshopper.
 
 * UI and workspace
 * Navigation in Rhino: Pan, Zoom, Rotate
